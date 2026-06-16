@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>연락 | 이지현의 포트폴리오</title>
+    <meta name="description" content="이지현 포트폴리오 연락 페이지" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <!-- JavaScript 파일 연결 -->
+    <script src="assets/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- 고정 header -->
+    <header class="header">
+      <div class="container">
+        <div class="top">
+          <h1>이지현의 포트폴리오</h1>
+          <button type="button" class="theme-toggle" id="themeToggle">
+            다크 모드
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 전체 레이아웃 -->
+    <div class="layout">
+      <!-- 사이드바 -->
+      <aside class="sidebar">
+        <nav aria-label="주요 메뉴">
+          <ul>
+            <li><a href="index.html">홈</a></li>
+            <li><a href="about.html">소개</a></li>
+            <li><a href="skills.html">기술</a></li>
+            <li><a href="projects.html">프로젝트</a></li>
+            <li><a href="experience.html">경험</a></li>
+            <li><a href="education.html">학력/자격</a></li>
+            <li><a href="contact.html" aria-current="page">연락</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- 본문 (모든 페이지 다름) -->
+      <main class="content">
+        <!-- 바로 연락하기 -->
+        <section id="contact-form" class="card">
+          <h3>바로 연락하기</h3>
+          <ul>
+            <li>
+              Email:
+              <a href="mailto:jhlee050505@gachon.ac.kr">
+                jhlee050505@gachon.ac.kr
+              </a>
+            </li>
+            <li>
+              GitHub:
+              <a href="https://github.com/leejihyunnida" target="_blank">
+                github.com/leejihyunnida
+              </a>
+            </li>
+          </ul>
+          <p class="form-description"></p>
+
+          <form class="survey-form">
+            <!-- 질문 1 -->
+            <div class="question-box">
+              <p class="question-title">1. 이름을 입력해주세요</p>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="이름 입력"
+              />
+            </div>
+
+            <!-- 질문 2 -->
+            <div class="question-box">
+              <p class="question-title">2. 이메일을 입력해주세요</p>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="email@example.com"
+              />
+            </div>
+
+            <!-- 질문 3 -->
+            <div class="question-box">
+              <p class="question-title">3. 연락 이유를 선택해주세요</p>
+              <select id="contact-reason" name="reason">
+                <option value="">선택하세요</option>
+                <option value="프로젝트 문의">프로젝트 문의</option>
+                <option value="협업 제안">협업 제안</option>
+                <option value="학습 관련 문의">학습 관련 문의</option>
+                <option value="기타">기타</option>
+              </select>
+            </div>
+
+            <!-- 질문 4 -->
+            <div class="question-box">
+              <p class="question-title">4. 문의 내용을 작성해주세요</p>
+              <textarea
+                id="contact-message"
+                rows="6"
+                name="message"
+                placeholder="문의 내용을 입력하세요"
+              ></textarea>
+            </div>
+
+            <!-- 연락처 폼 검증 결과 출력 영역 -->
+            <p id="result" class="form-result"></p>
+            <!-- 버튼 -->
+            <button type="submit">전송하기</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 이지현 포트폴리오</p>
+      </div>
+      <button type="button" class="to-top" id="toTop">▲ TOP</button>
+    </footer>
+  </body>
+</html>

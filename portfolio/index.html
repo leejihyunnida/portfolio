@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>홈 | 이지현의 포트폴리오</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <!-- JavaScript 파일 연결 -->
+    <script src="assets/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- 고정 header -->
+    <header class="header">
+      <div class="container">
+        <div class="top">
+          <h1>이지현의 포트폴리오</h1>
+          <button type="button" class="theme-toggle" id="themeToggle">
+            다크 모드
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 전체 레이아웃 -->
+    <div class="layout">
+      <!-- 사이드바 -->
+      <aside class="sidebar">
+        <nav aria-label="주요 메뉴">
+          <ul>
+            <li><a href="index.html">홈</a></li>
+            <li><a href="about.html">소개</a></li>
+            <li><a href="skills.html">기술</a></li>
+            <li><a href="projects.html">프로젝트</a></li>
+            <li><a href="experience.html">경험</a></li>
+            <li><a href="education.html">학력/자격</a></li>
+            <li><a href="contact.html">연락</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- 본문 (모든 페이지 다름 ) -->
+      <main class="content">
+        <!-- 검색 이동 영역 -->
+        <section class="card portfolio-search">
+          <h3>포트폴리오 검색</h3>
+          <p>원하는 항목을 선택하면 해당 위치로 바로 이동합니다.</p>
+          <form>
+            <select class="search-select" onchange="location = this.value">
+              <option>이동할 항목을 선택하세요</option>
+              <!-- 소개 -->
+              <option value="about.html#about-main">소개 - 프로필 카드</option>
+              <option value="about.html#interest-field">
+                소개 - 관심 분야
+              </option>
+              <option value="about.html#study-direction">
+                소개 - 학습 방향
+              </option>
+              <option value="about.html#final-goal">소개 - 최종 목표</option>
+              <!-- 기술 -->
+              <option value="skills.html#backend-skill">기술 - Backend</option>
+              <option value="skills.html#frontend-skill">
+                기술 - Frontend
+              </option>
+              <option value="skills.html#tools-skill">기술 - Tools</option>
+              <!-- 프로젝트 -->
+              <option value="projects.html#projects-main">
+                프로젝트 - 프로젝트 소개
+              </option>
+              <option value="projects.html#project1">
+                프로젝트 - Speak Kids
+              </option>
+              <option value="projects.html#project2">
+                프로젝트 - 유아 발달 기록 관리 서비스
+              </option>
+              <!-- 경험 -->
+              <option value="experience.html#experience-main">
+                경험 - 경험 소개
+              </option>
+              <option value="experience.html#experience-programming">
+                경험 - 프로그래밍 및 자료구조 학습
+              </option>
+              <option value="experience.html#experience-web">
+                경험 - 웹 프로그래밍 학습 활동
+              </option>
+              <!-- 학력 -->
+              <option value="education.html#education-main">
+                학력 - 학력/자격 소개
+              </option>
+              <option value="education.html#education-school">
+                학력 - 학력
+              </option>
+              <option value="education.html#education-study">
+                학력 - 자격 / 학습
+              </option>
+              <option value="education.html#education-activity">
+                학력 - 활동
+              </option>
+              <!-- 연락 -->
+              <option value="contact.html#contact-path">
+                연락 - 연락 경로
+              </option>
+              <option value="contact.html#contact-form">
+                연락 - 바로 연락하기
+              </option>
+            </select>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 이지현 포트폴리오</p>
+      </div>
+      <button type="button" class="to-top" id="toTop">▲ TOP</button>
+    </footer>
+  </body>
+</html>

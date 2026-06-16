@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>경험 | 이지현의 포트폴리오</title>
+    <meta name="description" content="이지현 포트폴리오 경험 페이지" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <!-- JavaScript 파일 연결 -->
+    <script src="assets/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- 고정 header -->
+    <header class="header">
+      <div class="container">
+        <div class="top">
+          <h1>이지현의 포트폴리오</h1>
+          <button type="button" class="theme-toggle" id="themeToggle">
+            다크 모드
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 전체 레이아웃 -->
+    <div class="layout">
+      <!-- 사이드바 -->
+      <aside class="sidebar">
+        <nav aria-label="주요 메뉴">
+          <ul>
+            <li><a href="index.html">홈</a></li>
+            <li><a href="about.html">소개</a></li>
+            <li><a href="skills.html">기술</a></li>
+            <li><a href="projects.html">프로젝트</a></li>
+            <li><a href="experience.html" aria-current="page">경험</a></li>
+            <li><a href="education.html">학력/자격</a></li>
+            <li><a href="contact.html">연락</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- 본문 (모든 페이지 다름) -->
+      <main class="content">
+        <!-- 프로그래밍 및 자료구조 학습 -->
+        <section id="experience-programming" class="card scroll-target">
+          <section class="card active-card">
+            <h3>프로그래밍 및 자료구조 학습</h3>
+            <p>
+              <strong>내용:</strong>
+              C언어, Python, 자료구조, 이산수학 학습
+            </p>
+            <ul>
+              <li>기초 프로그래밍 문법과 자료구조 개념 학습</li>
+              <li>다양한 문제에 자료구조와 로직을 적용하는 과정 경험</li>
+              <li>코드 복습과 반복 학습을 통한 문제 해결 과정 이해</li>
+            </ul>
+          </section>
+        </section>
+
+        <!-- 웹 프로그래밍 학습 활동 -->
+        <section id="experience-web" class="card scroll-target">
+          <section class="card active-card">
+            <h3>웹 프로그래밍 학습 활동</h3>
+            <p>
+              <strong>내용:</strong>
+              HTML, CSS, JavaScript 기반 웹 프로그래밍 실습
+            </p>
+            <ul>
+              <li>기본적인 웹 페이지 구조 및 화면 구성 학습</li>
+              <li>사용자 흐름을 고려한 인터페이스 구성 경험</li>
+              <li>개인 포트폴리오 웹사이트 기획 및 화면 구조 설계 활동</li>
+            </ul>
+            <div class="portfolio-links">
+              <a
+                herf="https://내 포트폴리오 주소"
+                target="_blank"
+                class="portfolio-btn"
+              >
+                포트폴리오 보기</a
+              >
+              <a
+                herf="https://github.com/leejihyunnida"
+                target="_blank"
+                class="portfolio-btn"
+              >
+                소스 코드 보기</a
+              >
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 이지현 포트폴리오</p>
+      </div>
+      <button type="button" class="to-top" id="toTop">▲ TOP</button>
+    </footer>
+  </body>
+</html>

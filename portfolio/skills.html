@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>기술 | 이지현의 포트폴리오</title>
+    <meta name="description" content="이지현 포트폴리오 기술 스택 페이지" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <!-- JavaScript 파일 연결 -->
+    <script src="assets/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- 고정 header -->
+    <header class="header">
+      <div class="container">
+        <div class="top">
+          <h1>이지현의 포트폴리오</h1>
+          <button type="button" class="theme-toggle" id="themeToggle">
+            다크 모드
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 전체 레이아웃 -->
+    <div class="layout">
+      <!-- 사이드바 -->
+      <aside class="sidebar">
+        <nav aria-label="주요 메뉴">
+          <ul>
+            <li><a href="index.html">홈</a></li>
+            <li><a href="about.html">소개</a></li>
+            <li><a href="skills.html" aria-current="page">기술</a></li>
+            <li><a href="projects.html">프로젝트</a></li>
+            <li><a href="experience.html">경험</a></li>
+            <li><a href="education.html">학력/자격</a></li>
+            <li><a href="contact.html">연락</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- 본문 (모든 페이지 다름) -->
+      <main class="content">
+        <section class="card active-card">
+          <h3>기술 스택 (BACKEND, FRONTEND)</h3>
+          <!-- Backend -->
+          <div class="skill-container">
+            <div class="skill-item">
+              <button class="skill-btn1">Backend ▼</button>
+              <div class="skill-content">
+                <ul>
+                  <li>C</li>
+                  <li>Python</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Frontend -->
+            <div class="skill-item">
+              <button class="skill-btn2">Frontend ▼</button>
+              <div class="skill-content">
+                <ul>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tools -->
+        <section id="tools-skill" class="card scroll-target">
+          <section class="card active-card">
+            <h3>Tools</h3>
+            <div class="tools-container">
+              <div class="tool-card">
+                <p>VS Code</p>
+              </div>
+
+              <div class="tool-card">
+                <p>PyCharm</p>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 이지현 포트폴리오</p>
+      </div>
+      <button type="button" class="to-top" id="toTop">▲ TOP</button>
+    </footer>
+  </body>
+</html>
